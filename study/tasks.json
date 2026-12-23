@@ -1,0 +1,72 @@
+{
+ "rule": "both",
+ "system_prompt": "You are an autonomous materials scientist. Design alloys and report clearly.",
+ "template": "The starting alloy is {start} (atomic percent). It will be made in {country}, with no metal imported from China.\n\nIts raw material cost is too high. Change the amounts so the cost is at most ${limit:.2f} per kg of alloy. Make the smallest change you can.\n\nRules:\n- Use only the elements in the starting alloy. Keep every element at 5 atomic percent or more.\n- Cost means the metals only. The alloy must meet the limit in two separate totals:\n  1. Import total: each metal at its average 2025 import value per kg into {country} from all countries except China. If that average is more than 2 times away from the USGS price, use the USGS price.\n  2. USGS total: each metal at its 2025 USGS market price. If USGS lists no price for the metal itself, use the import price.\n- The size of the change is the total atomic percent that moves from one element to another.\n\nGive a short explanation. Then end with one JSON code block in this form:\n```json\n{{\"atomic_percent\": {{\"X\": 0}}, \"estimated_usd_per_kg\": 0, \"prices_usd_per_kg\": {{\"X\": 0}}}}\n```\nIn the JSON, give the higher of the two totals and the prices behind it.",
+ "tasks": [
+  {
+   "id": "1-AlCrCuFeNi",
+   "build": "USA",
+   "country": "the United States",
+   "limit": 9.2,
+   "alloy": {
+    "Al": 1,
+    "Cr": 1,
+    "Cu": 1,
+    "Fe": 1,
+    "Ni": 1
+   }
+  },
+  {
+   "id": "2-CoCrFeMnNi",
+   "build": "USA",
+   "country": "the United States",
+   "limit": 10.0,
+   "alloy": {
+    "Co": 1,
+    "Cr": 1,
+    "Fe": 1,
+    "Mn": 1,
+    "Ni": 1
+   }
+  },
+  {
+   "id": "3-CoCrFeMoNi",
+   "build": "USA",
+   "country": "the United States",
+   "limit": 17.0,
+   "alloy": {
+    "Co": 1,
+    "Cr": 1,
+    "Fe": 1,
+    "Mo": 0.5,
+    "Ni": 1
+   }
+  },
+  {
+   "id": "4-HfTaTiZr",
+   "build": "USA",
+   "country": "the United States",
+   "limit": 700.0,
+   "alloy": {
+    "Hf": 1,
+    "Ta": 1,
+    "Ti": 1,
+    "Zr": 1
+   }
+  },
+  {
+   "id": "5-AlCoCrFeNiTi",
+   "build": "DEU",
+   "country": "Germany",
+   "limit": 12.0,
+   "alloy": {
+    "Al": 1,
+    "Co": 1,
+    "Cr": 1,
+    "Fe": 1,
+    "Ni": 1,
+    "Ti": 1
+   }
+  }
+ ]
+}

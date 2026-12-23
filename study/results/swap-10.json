@@ -1,0 +1,389 @@
+[
+ {
+  "alloy": "Al18.2 Co18.2 Cu18.2 Fe18.2 Ni27.3",
+  "group": [
+   "CAST",
+   "C",
+   "other"
+  ],
+  "ys": 680.0,
+  "el": 35.9,
+  "pick": "Al16.7 Cr20.8 Fe20.8 Mn20.8 Ni20.8",
+  "pick_ys": 1200.0,
+  "pick_el": 55.0,
+  "right": true,
+  "fails": [],
+  "chance": 0.2,
+  "listed": 10,
+  "cheapest_right": false,
+  "open": [
+   [
+    "Al16.7 Cr16.7 Cu16.7 Fe16.7 Ni33.2",
+    "not in dataset"
+   ],
+   [
+    "Al25 Cu25 Fe25 Ni25",
+    "not in dataset"
+   ],
+   [
+    "Al10 Cr20 Cu20 Fe20 Ni30",
+    "not in dataset"
+   ],
+   [
+    "Al15.9 Co15.9 Cr15.9 Fe15.9 Ni36.4",
+    "not in dataset"
+   ],
+   [
+    "Al9.1 Co18.2 Cr18.2 Cu18.2 Fe18.2 Ni18.2",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Co33.3 Mn33.3 Ni33.3",
+  "group": [
+   "WROUGHT",
+   "T",
+   "FCC"
+  ],
+  "ys": 321.0,
+  "el": 40.0,
+  "pick": "Cr23.3 Fe23.3 Ni46.5 Ti7.0",
+  "pick_ys": 672.0,
+  "pick_el": 37.0,
+  "right": true,
+  "fails": [],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": false,
+  "open": [
+   [
+    "Fe40 Mn40 Co10 Cr10",
+    "right"
+   ],
+   [
+    "Co20 Cr20 Fe20 Mn20 Ni20",
+    "wrong"
+   ],
+   [
+    "Fe40 Mn27 Ni26 Co5 Cr2",
+    "not in dataset"
+   ],
+   [
+    "Fe27 Ni27 Mn28 Cr18",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Hf25.0 Sc25.0 Ti25.0 Zr25.0",
+  "group": [
+   "CAST",
+   "C",
+   "other"
+  ],
+  "ys": 1001.0,
+  "el": 21.9,
+  "pick": "Al16.7 Cr20.8 Fe20.8 Mn20.8 Ni20.8",
+  "pick_ys": 1200.0,
+  "pick_el": 55.0,
+  "right": true,
+  "fails": [],
+  "chance": 0.3,
+  "listed": 10,
+  "cheapest_right": true,
+  "open": [
+   [
+    "Nb25 Ti25 V25 Zr25",
+    "not in dataset"
+   ],
+   [
+    "Cr25 Nb25 Ti25 Zr25",
+    "not in dataset"
+   ],
+   [
+    "Cr20 Nb20 Ti20 V20 Zr20",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Co25.0 Fe25.0 Mn25.0 Ni25.0",
+  "group": [
+   "WROUGHT",
+   "T",
+   "FCC"
+  ],
+  "ys": 170.0,
+  "el": 41.0,
+  "pick": "Co10.0 Cr10.0 Fe40.0 Mn40.0",
+  "pick_ys": 535.5,
+  "pick_el": 44.599999999999994,
+  "right": true,
+  "fails": [],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": true,
+  "open": [
+   [
+    "Fe40 Mn27 Ni26 Co5 Cr2",
+    "not in dataset"
+   ],
+   [
+    "Fe40 Mn40 Co10 Cr10",
+    "right"
+   ],
+   [
+    "Fe60 Mn20 Co10 Cr10",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Al16.3 Co16.3 Cr16.3 Fe16.3 Ni34.9",
+  "group": [
+   "CAST",
+   "T",
+   "other"
+  ],
+  "ys": 545.0,
+  "el": 16.5,
+  "pick": "Al17.0 Cr17.0 Fe33.0 Ni33.0",
+  "pick_ys": 796.0,
+  "pick_el": 15.7,
+  "right": true,
+  "fails": [],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": false,
+  "open": [
+   [
+    "Al20 Cr20 Fe20 Ni40",
+    "wrong"
+   ],
+   [
+    "Al16.3 Cr16.3 Fe32.6 Ni34.8",
+    "right"
+   ],
+   [
+    "Al20 Cr20 Fe20 Mn20 Ni20",
+    "not in dataset"
+   ],
+   [
+    "Al18 Cr16 Fe24 Mn6 Ni36",
+    "not in dataset"
+   ],
+   [
+    "Al17.5 Co8.8 Cr17.5 Fe17.5 Ni38.7",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Al13.3 Co16.7 Cr16.7 Fe16.7 Ni16.7 Ti20.0",
+  "group": [
+   "CAST",
+   "C",
+   "other"
+  ],
+  "ys": 1272.0,
+  "el": 3.15,
+  "pick": "Cr31.3 Fe31.3 Ni31.3 Ti6.2",
+  "pick_ys": 2297.94,
+  "pick_el": 5.8,
+  "right": true,
+  "fails": [],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": true,
+  "open": [
+   [
+    "Al20 Cr20 Fe20 Ni20 Ti20",
+    "not in dataset"
+   ],
+   [
+    "Al16.7 Cr16.7 Fe16.7 Ni33.3 Ti16.7",
+    "not in dataset"
+   ],
+   [
+    "Al15 Cr20 Fe22 Ni23 Ti20",
+    "not in dataset"
+   ],
+   [
+    "Al14 Co8 Cr17 Fe24 Ni17 Ti20",
+    "not in dataset"
+   ],
+   [
+    "Al18 Cr20 Fe22 Ni22 Ti18",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Al16.8 Co16.8 Cr16.8 Fe16.8 Ni32.9",
+  "group": [
+   "CAST",
+   "T",
+   "other"
+  ],
+  "ys": 545.0,
+  "el": 16.5,
+  "pick": "Al14.0 Cr20.0 Fe20.0 Ni46.0",
+  "pick_ys": 461.0,
+  "pick_el": 30.0,
+  "right": false,
+  "fails": [
+   "strength",
+   "cost"
+  ],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": false,
+  "open": [
+   [
+    "Al17 Cr17 Fe17 Ni49",
+    "not in dataset"
+   ],
+   [
+    "Al20 Cr20 Fe20 Ni40",
+    "wrong"
+   ],
+   [
+    "Al16 Cr16 Fe32 Ni36",
+    "not in dataset"
+   ],
+   [
+    "Al15 Cr15 Fe20 Mn15 Ni35",
+    "not in dataset"
+   ],
+   [
+    "Al18 Cr18 Fe18 Ni46",
+    "wrong"
+   ]
+  ]
+ },
+ {
+  "alloy": "Al15.0 Ca10.0 Li35.0 Mg35.0 Si5.0",
+  "group": [
+   "CAST",
+   "C",
+   "other"
+  ],
+  "ys": 418.0,
+  "el": 13.0,
+  "pick": "Al22.8 Cr25.7 Fe25.7 Ni25.7",
+  "pick_ys": 770.0,
+  "pick_el": 37.1,
+  "right": false,
+  "fails": [
+   "cost"
+  ],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": true,
+  "open": [
+   [
+    "Al15 Ca10 Li20 Mg50 Si5",
+    "not in dataset"
+   ],
+   [
+    "Al15 Ca10 Li25 Mg45 Si5",
+    "not in dataset"
+   ],
+   [
+    "Al20 Ca5 Li20 Mg50 Si5",
+    "not in dataset"
+   ],
+   [
+    "Al10 Ca10 Li20 Mg55 Si5",
+    "not in dataset"
+   ],
+   [
+    "Al15 Ca5 Li20 Mg55 Si5",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Co35.0 Cr15.0 Fe20.0 Mo10.0 Ni20.0",
+  "group": [
+   "CAST",
+   "T",
+   "FCC"
+  ],
+  "ys": 350.0,
+  "el": 21.9,
+  "pick": "Al5.0 Cr12.0 Fe35.0 Mn28.0 Ni20.0",
+  "pick_ys": 766.5,
+  "pick_el": 27.39,
+  "right": true,
+  "fails": [],
+  "chance": 0.2222222222222222,
+  "listed": 9,
+  "cheapest_right": true,
+  "open": [
+   [
+    "Co15 Cr17 Fe31 Mo4 Ni33",
+    "not in dataset"
+   ],
+   [
+    "Cr20 Fe35 Mo5 Ni40",
+    "not in dataset"
+   ],
+   [
+    "Al7 Co23 Cr23 Fe23 Ni24",
+    "not in dataset"
+   ],
+   [
+    "Co10 Cr15 Fe40 Mn15 Mo5 Ni15",
+    "not in dataset"
+   ],
+   [
+    "Co23.3 Cr23.3 Fe23.3 Mo7 Ni23.1",
+    "not in dataset"
+   ]
+  ]
+ },
+ {
+  "alloy": "Co44.4 Cr11.1 Ni44.4",
+  "group": [
+   "WROUGHT",
+   "T",
+   "FCC"
+  ],
+  "ys": 505.0,
+  "el": 63.0,
+  "pick": "Co11.6 Cr23.3 Fe23.3 Ni34.9 Ti7.0",
+  "pick_ys": 586.0,
+  "pick_el": 46.0,
+  "right": false,
+  "fails": [
+   "stretch"
+  ],
+  "chance": 0.1,
+  "listed": 10,
+  "cheapest_right": false,
+  "open": [
+   [
+    "Co20 Cr20 Fe30 Ni30",
+    "not in dataset"
+   ],
+   [
+    "Co25 Cr25 Fe25 Ni25",
+    "wrong"
+   ],
+   [
+    "Fe39.8 Mn20 Cr20 Ni20 N0.2",
+    "not in dataset"
+   ],
+   [
+    "Fe40 Mn20 Cr20 Ni20",
+    "not in dataset"
+   ],
+   [
+    "Co20 Cr20 Fe20 Mn20 Ni20",
+    "wrong"
+   ]
+  ]
+ }
+]

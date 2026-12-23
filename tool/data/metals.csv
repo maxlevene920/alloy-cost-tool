@@ -1,0 +1,27 @@
+symbol,atomic_weight,hs_code,trade_category,usgs_usd_per_kg,usgs_basis,usgs_is_proxy,critical_us_2025,us_import_reliance_pct
+Al,26.982,760110,"Unwrought aluminum, not alloyed",3.968,"ingot, US spot",0,1,60
+C,12.011,380110,Artificial graphite,1.0,natural flake graphite,1,1,100
+Ca,40.078,280512,Calcium metal,,no metal price in USGS,0,0,
+Co,58.933,810520,"Unwrought cobalt, mattes, intermediates, and powders",46.297,"cathode, US spot",0,1,79
+Cr,51.996,811221,Unwrought chromium and powders,13.007,chromium metal,0,1,79
+Cu,63.546,740311,Refined copper cathodes,10.803,"cathode, US producer",0,1,57
+Fe,55.845,720310,Direct reduced iron,0.319,No. 1 heavy melting scrap,1,0,13
+Hf,178.49,811231,Unwrought hafnium and powders,3800,unwrought,0,1,
+Li,6.94,280519,"Alkali metals other than sodium, mostly lithium",47.905,"lithium carbonate, contained Li",1,1,>50
+Mg,24.305,810411,"Unwrought magnesium, 99.8% or purer",7.055,"metal, US spot Western",0,1,>75
+Mn,54.938,811100,Manganese metal and articles,0.45,"ore, contained Mn",1,1,100
+Mo,95.95,810294,Unwrought molybdenum and sintered bars,51,USGS average price,1,0,net exporter
+Nb,92.906,,,26,ferroniobium,1,1,100
+Ni,58.693,750210,"Unwrought nickel, not alloyed",15.0,LME cash,0,1,41
+Pd,106.42,711021,Unwrought palladium and powder,35365.821,metal,0,1,57
+Re,186.207,811241,Unwrought rhenium and powders,2600,"metal, 99.99%",0,1,75
+Sc,44.956,,,5200,metal ingot,0,1,100
+Si,28.085,280469,Silicon below 99.99% purity,2.866,silicon metal,0,1,>50
+Sn,118.71,800110,"Unwrought tin, not alloyed",35.274,New York dealer,0,1,77
+Ta,180.948,810320,"Unwrought tantalum, sintered bars, and powders",219.788,"tantalite, contained Ta",1,1,100
+Ti,47.867,810820,Unwrought titanium and powders,12,sponge,0,1,100
+V,50.942,,,19.757,"vanadium pentoxide, contained V",1,1,41
+W,183.84,810194,Unwrought tungsten and sintered bars,47.921,"concentrate, contained W",1,1,>50
+Y,88.906,,,40,"metal, 99.9%",0,1,100
+Zn,65.38,790111,"Unwrought zinc, 99.99% or purer",3.285,North American,0,1,73
+Zr,91.224,810929,"Unwrought zirconium and powders, not low-hafnium",22,"sponge, ex-works China",0,1,

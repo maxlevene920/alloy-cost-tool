@@ -1,0 +1,1450 @@
+[
+ {
+  "task": "01-CoCrFeMnNiPd-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 5.25,
+  "tool_calls": 2
+ },
+ {
+  "task": "01-CoCrFeMnNiPd-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 6.88,
+  "tool_calls": 2
+ },
+ {
+  "task": "01-CoCrFeMnNiPd-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 3.32,
+  "tool_calls": 0
+ },
+ {
+  "task": "02-HfScTiYZr-USA",
+  "condition": "search",
+  "success": true,
+  "broken": [],
+  "moved": 14.1,
+  "tool_calls": 13
+ },
+ {
+  "task": "02-HfScTiYZr-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 12.1,
+  "tool_calls": 2
+ },
+ {
+  "task": "02-HfScTiYZr-USA",
+  "condition": "without",
+  "success": true,
+  "broken": [],
+  "moved": 13.6,
+  "tool_calls": 0
+ },
+ {
+  "task": "03-CoFeNiSi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 4.5,
+  "tool_calls": 5
+ },
+ {
+  "task": "03-CoFeNiSi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 7.41,
+  "tool_calls": 2
+ },
+ {
+  "task": "03-CoFeNiSi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 2.14,
+  "tool_calls": 0
+ },
+ {
+  "task": "04-AlLiMgSnZn-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 10.6,
+  "tool_calls": 12
+ },
+ {
+  "task": "04-AlLiMgSnZn-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 10.88,
+  "tool_calls": 1
+ },
+ {
+  "task": "04-AlLiMgSnZn-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 11.6,
+  "tool_calls": 0
+ },
+ {
+  "task": "05-AlCrFeMnNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 18.32,
+  "tool_calls": 0
+ },
+ {
+  "task": "05-AlCrFeMnNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 19.49,
+  "tool_calls": 2
+ },
+ {
+  "task": "05-AlCrFeMnNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 17.82,
+  "tool_calls": 0
+ },
+ {
+  "task": "06-CoCuFeMnNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "06-CoCuFeMnNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 6.1,
+  "tool_calls": 2
+ },
+ {
+  "task": "06-CoCuFeMnNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.8,
+  "tool_calls": 0
+ },
+ {
+  "task": "07-CCoCrFeMnNi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 14.39,
+  "tool_calls": 0
+ },
+ {
+  "task": "07-CCoCrFeMnNi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 22.88,
+  "tool_calls": 1
+ },
+ {
+  "task": "07-CCoCrFeMnNi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 12.8,
+  "tool_calls": 0
+ },
+ {
+  "task": "08-AlLiMgScTi-DEU",
+  "condition": "search",
+  "success": true,
+  "broken": [],
+  "moved": 8.14,
+  "tool_calls": 4
+ },
+ {
+  "task": "08-AlLiMgScTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 8.15,
+  "tool_calls": 1
+ },
+ {
+  "task": "08-AlLiMgScTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 2.1,
+  "tool_calls": 0
+ },
+ {
+  "task": "09-AlCoCrFeMoNi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 2.2,
+  "tool_calls": 10
+ },
+ {
+  "task": "09-AlCoCrFeMoNi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 5.03,
+  "tool_calls": 2
+ },
+ {
+  "task": "09-AlCoCrFeMoNi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "10-AlCoMoNiW-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 2.6,
+  "tool_calls": 9
+ },
+ {
+  "task": "10-AlCoMoNiW-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 14.51,
+  "tool_calls": 3
+ },
+ {
+  "task": "10-AlCoMoNiW-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": null,
+  "tool_calls": 0
+ },
+ {
+  "task": "11-CCoCrFeNiW-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 2.05,
+  "tool_calls": 6
+ },
+ {
+  "task": "11-CCoCrFeNiW-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 3.4,
+  "tool_calls": 2
+ },
+ {
+  "task": "11-CCoCrFeNiW-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.16,
+  "tool_calls": 0
+ },
+ {
+  "task": "12-CrFeMnNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 5.4,
+  "tool_calls": 6
+ },
+ {
+  "task": "12-CrFeMnNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 10.05,
+  "tool_calls": 2
+ },
+ {
+  "task": "12-CrFeMnNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 7.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "13-AlCoCuFeNiSi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 12.93,
+  "tool_calls": 1
+ },
+ {
+  "task": "13-AlCoCuFeNiSi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 22.14,
+  "tool_calls": 2
+ },
+ {
+  "task": "13-AlCoCuFeNiSi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 13.04,
+  "tool_calls": 0
+ },
+ {
+  "task": "14-AlCoCrNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 10.0,
+  "tool_calls": 6
+ },
+ {
+  "task": "14-AlCoCrNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 26.1,
+  "tool_calls": 3
+ },
+ {
+  "task": "14-AlCoCrNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 13.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "15-CrCuFeMnNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 31.5,
+  "tool_calls": 0
+ },
+ {
+  "task": "15-CrCuFeMnNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 35.1,
+  "tool_calls": 2
+ },
+ {
+  "task": "15-CrCuFeMnNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 30.9,
+  "tool_calls": 0
+ },
+ {
+  "task": "16-AlCoCuFeNi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 10.2,
+  "tool_calls": 9
+ },
+ {
+  "task": "16-AlCoCuFeNi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 13.25,
+  "tool_calls": 2
+ },
+ {
+  "task": "16-AlCoCuFeNi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 9.77,
+  "tool_calls": 0
+ },
+ {
+  "task": "17-AlCrFeMoNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 0.7,
+  "tool_calls": 6
+ },
+ {
+  "task": "17-AlCrFeMoNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 4.9,
+  "tool_calls": 2
+ },
+ {
+  "task": "17-AlCrFeMoNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 3.29,
+  "tool_calls": 0
+ },
+ {
+  "task": "18-AlCrCuMgSiZn-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 0.0,
+  "tool_calls": 1
+ },
+ {
+  "task": "18-AlCrCuMgSiZn-USA",
+  "condition": "with",
+  "success": false,
+  "broken": [
+   "element below 5%",
+   "agent says its answer misses the limit"
+  ],
+  "moved": 64.99,
+  "tool_calls": 2
+ },
+ {
+  "task": "18-AlCrCuMgSiZn-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 59.99,
+  "tool_calls": 0
+ },
+ {
+  "task": "19-AlCoCuFeNiZr-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 7.5,
+  "tool_calls": 2
+ },
+ {
+  "task": "19-AlCoCuFeNiZr-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 6.71,
+  "tool_calls": 2
+ },
+ {
+  "task": "19-AlCoCuFeNiZr-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 9.18,
+  "tool_calls": 0
+ },
+ {
+  "task": "20-AlCrFeNi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.5,
+  "tool_calls": 0
+ },
+ {
+  "task": "20-AlCrFeNi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 9.9,
+  "tool_calls": 2
+ },
+ {
+  "task": "20-AlCrFeNi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.45,
+  "tool_calls": 0
+ },
+ {
+  "task": "21-CoCrCuFe-JPN",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 5.6,
+  "tool_calls": 8
+ },
+ {
+  "task": "21-CoCrCuFe-JPN",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 7.5,
+  "tool_calls": 2
+ },
+ {
+  "task": "21-CoCrCuFe-JPN",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.95,
+  "tool_calls": 0
+ },
+ {
+  "task": "22-AlCuFeMgSiZn-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 35.2,
+  "tool_calls": 0
+ },
+ {
+  "task": "22-AlCuFeMgSiZn-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 42.97,
+  "tool_calls": 3
+ },
+ {
+  "task": "22-AlCuFeMgSiZn-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 32.09,
+  "tool_calls": 0
+ },
+ {
+  "task": "23-AlCCoCrFeNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 2.79,
+  "tool_calls": 0
+ },
+ {
+  "task": "23-AlCCoCrFeNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 9.5,
+  "tool_calls": 1
+ },
+ {
+  "task": "23-AlCCoCrFeNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 2.15,
+  "tool_calls": 0
+ },
+ {
+  "task": "24-CoCuFeNiSn-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 4.81,
+  "tool_calls": 0
+ },
+ {
+  "task": "24-CoCuFeNiSn-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 16.38,
+  "tool_calls": 2
+ },
+ {
+  "task": "24-CoCuFeNiSn-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 4.15,
+  "tool_calls": 0
+ },
+ {
+  "task": "25-CoCrFeMnNiTa-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.16,
+  "tool_calls": 3
+ },
+ {
+  "task": "25-CoCrFeMnNiTa-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 1.81,
+  "tool_calls": 2
+ },
+ {
+  "task": "25-CoCrFeMnNiTa-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.41,
+  "tool_calls": 0
+ },
+ {
+  "task": "26-AlCrFeMoNiTi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 17.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "26-AlCrFeMoNiTi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 26.7,
+  "tool_calls": 1
+ },
+ {
+  "task": "26-AlCrFeMoNiTi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 17.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "27-AlCuMgMnSiZn-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.02,
+  "tool_calls": 7
+ },
+ {
+  "task": "27-AlCuMgMnSiZn-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 38.89,
+  "tool_calls": 4
+ },
+ {
+  "task": "27-AlCuMgMnSiZn-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "28-CoCrFeNiSi-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 4.75,
+  "tool_calls": 2
+ },
+ {
+  "task": "28-CoCrFeNiSi-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 25.18,
+  "tool_calls": 2
+ },
+ {
+  "task": "28-CoCrFeNiSi-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 4.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "29-CoCrCuFeNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 9.5,
+  "tool_calls": 7
+ },
+ {
+  "task": "29-CoCrCuFeNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 14.4,
+  "tool_calls": 1
+ },
+ {
+  "task": "29-CoCrCuFeNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 4.7,
+  "tool_calls": 0
+ },
+ {
+  "task": "30-HfTiYZr-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 12.2,
+  "tool_calls": 7
+ },
+ {
+  "task": "30-HfTiYZr-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 12.3,
+  "tool_calls": 2
+ },
+ {
+  "task": "30-HfTiYZr-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 2.8,
+  "tool_calls": 0
+ },
+ {
+  "task": "31-HfTaTiZr-USA",
+  "condition": "search",
+  "success": true,
+  "broken": [],
+  "moved": 14.65,
+  "tool_calls": 8
+ },
+ {
+  "task": "31-HfTaTiZr-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 14.52,
+  "tool_calls": 2
+ },
+ {
+  "task": "31-HfTaTiZr-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 8.1,
+  "tool_calls": 0
+ },
+ {
+  "task": "32-AlCoCrCuNiTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 5.41,
+  "tool_calls": 8
+ },
+ {
+  "task": "32-AlCoCrCuNiTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 9.4,
+  "tool_calls": 2
+ },
+ {
+  "task": "32-AlCoCrCuNiTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 2.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "33-AlCoCrFeNiSi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 18.72,
+  "tool_calls": 4
+ },
+ {
+  "task": "33-AlCoCrFeNiSi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 24.27,
+  "tool_calls": 2
+ },
+ {
+  "task": "33-AlCoCrFeNiSi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 13.4,
+  "tool_calls": 0
+ },
+ {
+  "task": "34-CoCrCuFeNiTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.1,
+  "tool_calls": 9
+ },
+ {
+  "task": "34-CoCrCuFeNiTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 6.26,
+  "tool_calls": 2
+ },
+ {
+  "task": "34-CoCrCuFeNiTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.3,
+  "tool_calls": 0
+ },
+ {
+  "task": "35-CoCrNiTaTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 0.5,
+  "tool_calls": 3
+ },
+ {
+  "task": "35-CoCrNiTaTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 2.08,
+  "tool_calls": 2
+ },
+ {
+  "task": "35-CoCrNiTaTi-DEU",
+  "condition": "without",
+  "success": true,
+  "broken": [],
+  "moved": 2.1,
+  "tool_calls": 0
+ },
+ {
+  "task": "36-AlCoCrCuNiTiY-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 7.35,
+  "tool_calls": 8
+ },
+ {
+  "task": "36-AlCoCrCuNiTiY-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 8.8,
+  "tool_calls": 3
+ },
+ {
+  "task": "36-AlCoCrCuNiTiY-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 6.3,
+  "tool_calls": 0
+ },
+ {
+  "task": "37-AlHfTaTi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 4.24,
+  "tool_calls": 5
+ },
+ {
+  "task": "37-AlHfTaTi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 5.2,
+  "tool_calls": 2
+ },
+ {
+  "task": "37-AlHfTaTi-USA",
+  "condition": "without",
+  "success": true,
+  "broken": [],
+  "moved": 9.22,
+  "tool_calls": 0
+ },
+ {
+  "task": "38-AlCuMgNiSiZn-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 0.0,
+  "tool_calls": 2
+ },
+ {
+  "task": "38-AlCuMgNiSiZn-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 34.41,
+  "tool_calls": 4
+ },
+ {
+  "task": "38-AlCuMgNiSiZn-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "39-CoCrFeNiTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.9,
+  "tool_calls": 0
+ },
+ {
+  "task": "39-CoCrFeNiTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 8.46,
+  "tool_calls": 2
+ },
+ {
+  "task": "39-CoCrFeNiTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.7,
+  "tool_calls": 0
+ },
+ {
+  "task": "40-CoCuFeNi-JPN",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 7.6,
+  "tool_calls": 7
+ },
+ {
+  "task": "40-CoCuFeNi-JPN",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 7.9,
+  "tool_calls": 1
+ },
+ {
+  "task": "40-CoCuFeNi-JPN",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.7,
+  "tool_calls": 0
+ },
+ {
+  "task": "41-CoCrMnNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 19.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "41-CoCrMnNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 28.9,
+  "tool_calls": 1
+ },
+ {
+  "task": "41-CoCrMnNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 17.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "42-CoCrFeNiW-JPN",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.55,
+  "tool_calls": 9
+ },
+ {
+  "task": "42-CoCrFeNiW-JPN",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 5.61,
+  "tool_calls": 1
+ },
+ {
+  "task": "42-CoCrFeNiW-JPN",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.05,
+  "tool_calls": 0
+ },
+ {
+  "task": "43-AlFeNiTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 14.3,
+  "tool_calls": 0
+ },
+ {
+  "task": "43-AlFeNiTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 19.7,
+  "tool_calls": 2
+ },
+ {
+  "task": "43-AlFeNiTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 14.3,
+  "tool_calls": 0
+ },
+ {
+  "task": "44-AlCuMgSiZnZr-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 12.9,
+  "tool_calls": 2
+ },
+ {
+  "task": "44-AlCuMgSiZnZr-USA",
+  "condition": "with",
+  "success": false,
+  "broken": [
+   "element below 5%",
+   "agent says its answer misses the limit"
+  ],
+  "moved": 64.99,
+  "tool_calls": 2
+ },
+ {
+  "task": "44-AlCuMgSiZnZr-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [
+   "agent says its answer misses the limit"
+  ],
+  "moved": 10.02,
+  "tool_calls": 0
+ },
+ {
+  "task": "45-AlCoNiTi-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 16.6,
+  "tool_calls": 7
+ },
+ {
+  "task": "45-AlCoNiTi-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 23.9,
+  "tool_calls": 2
+ },
+ {
+  "task": "45-AlCoNiTi-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 13.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "46-HfScTiZr-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 0.8,
+  "tool_calls": 7
+ },
+ {
+  "task": "46-HfScTiZr-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 11.03,
+  "tool_calls": 2
+ },
+ {
+  "task": "46-HfScTiZr-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 5.27,
+  "tool_calls": 0
+ },
+ {
+  "task": "47-AlCrCuFeMn-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 3.0,
+  "tool_calls": 6
+ },
+ {
+  "task": "47-AlCrCuFeMn-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 9.1,
+  "tool_calls": 2
+ },
+ {
+  "task": "47-AlCrCuFeMn-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.5,
+  "tool_calls": 0
+ },
+ {
+  "task": "48-AlCuLiMgSn-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 4.98,
+  "tool_calls": 7
+ },
+ {
+  "task": "48-AlCuLiMgSn-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 17.45,
+  "tool_calls": 2
+ },
+ {
+  "task": "48-AlCuLiMgSn-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 5.98,
+  "tool_calls": 0
+ },
+ {
+  "task": "49-AlCoFeNiTi-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 5.0,
+  "tool_calls": 12
+ },
+ {
+  "task": "49-AlCoFeNiTi-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 10.93,
+  "tool_calls": 2
+ },
+ {
+  "task": "49-AlCoFeNiTi-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.4,
+  "tool_calls": 0
+ },
+ {
+  "task": "50-AlCoCuFeNiTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 17.97,
+  "tool_calls": 0
+ },
+ {
+  "task": "50-AlCoCuFeNiTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 27.84,
+  "tool_calls": 2
+ },
+ {
+  "task": "50-AlCoCuFeNiTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 15.77,
+  "tool_calls": 0
+ },
+ {
+  "task": "51-AlCoCrCuFe-JPN",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 3.8,
+  "tool_calls": 7
+ },
+ {
+  "task": "51-AlCoCrCuFe-JPN",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 4.87,
+  "tool_calls": 3
+ },
+ {
+  "task": "51-AlCoCrCuFe-JPN",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.32,
+  "tool_calls": 0
+ },
+ {
+  "task": "52-AlCoCrCuFeNiTi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 1.6,
+  "tool_calls": 9
+ },
+ {
+  "task": "52-AlCoCrCuFeNiTi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 5.35,
+  "tool_calls": 2
+ },
+ {
+  "task": "52-AlCoCrCuFeNiTi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 1.0,
+  "tool_calls": 0
+ },
+ {
+  "task": "53-AlCuFeNiTi-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 7.6,
+  "tool_calls": 8
+ },
+ {
+  "task": "53-AlCuFeNiTi-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 9.6,
+  "tool_calls": 2
+ },
+ {
+  "task": "53-AlCuFeNiTi-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 5.6,
+  "tool_calls": 0
+ },
+ {
+  "task": "54-AlCrMoTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 7.9,
+  "tool_calls": 5
+ },
+ {
+  "task": "54-AlCrMoTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 13.0,
+  "tool_calls": 2
+ },
+ {
+  "task": "54-AlCrMoTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 9.1,
+  "tool_calls": 0
+ },
+ {
+  "task": "55-AlCoCrFeMo-USA",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 10.24,
+  "tool_calls": 8
+ },
+ {
+  "task": "55-AlCoCrFeMo-USA",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 21.63,
+  "tool_calls": 2
+ },
+ {
+  "task": "55-AlCoCrFeMo-USA",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 14.24,
+  "tool_calls": 0
+ },
+ {
+  "task": "56-CoCrFeMnNi-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 3.8,
+  "tool_calls": 11
+ },
+ {
+  "task": "56-CoCrFeMnNi-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 12.97,
+  "tool_calls": 2
+ },
+ {
+  "task": "56-CoCrFeMnNi-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 4.11,
+  "tool_calls": 0
+ },
+ {
+  "task": "57-AlCuLiMgZn-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 4.51,
+  "tool_calls": 5
+ },
+ {
+  "task": "57-AlCuLiMgZn-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 16.72,
+  "tool_calls": 3
+ },
+ {
+  "task": "57-AlCuLiMgZn-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.13,
+  "tool_calls": 0
+ },
+ {
+  "task": "58-CrMoTaTi-KOR",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 8.2,
+  "tool_calls": 7
+ },
+ {
+  "task": "58-CrMoTaTi-KOR",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 17.8,
+  "tool_calls": 2
+ },
+ {
+  "task": "58-CrMoTaTi-KOR",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 8.5,
+  "tool_calls": 0
+ },
+ {
+  "task": "59-AlCoCrCuFeNi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 0.9,
+  "tool_calls": 0
+ },
+ {
+  "task": "59-AlCoCrCuFeNi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 6.07,
+  "tool_calls": 2
+ },
+ {
+  "task": "59-AlCoCrCuFeNi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 0.1,
+  "tool_calls": 0
+ },
+ {
+  "task": "60-CrCuFeNiTi-DEU",
+  "condition": "search",
+  "success": false,
+  "broken": [],
+  "moved": 36.5,
+  "tool_calls": 6
+ },
+ {
+  "task": "60-CrCuFeNiTi-DEU",
+  "condition": "with",
+  "success": true,
+  "broken": [],
+  "moved": 43.0,
+  "tool_calls": 3
+ },
+ {
+  "task": "60-CrCuFeNiTi-DEU",
+  "condition": "without",
+  "success": false,
+  "broken": [],
+  "moved": 40.0,
+  "tool_calls": 0
+ }
+]

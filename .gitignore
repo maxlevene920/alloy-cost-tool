@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+# UN Comtrade data: reuse terms not confirmed
+tool/data/trade.csv
+tool/data/raw/
+tool/data/countries_full.csv
+tool/data/*.tmp
+# Agent logs hold trade data and local paths
+study/traces/
+study/tasks-new.json
+.claude/

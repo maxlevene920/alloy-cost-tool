@@ -1,0 +1,12 @@
+{
+ "nodata": {
+  "answers": 88,
+  "average_gap_points": 10.0,
+  "within_10_points": 52
+ },
+ "search": {
+  "answers": 10,
+  "average_gap_points": 8.0,
+  "within_10_points": 8
+ }
+}

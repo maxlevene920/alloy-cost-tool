@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A cost tool for AI scientists</title>
+<style>
+:root{--bg:#f6f8f9;--ink:#172026;--soft:#4d5b64;--rule:#c5ced3;--blue:#1f5fbf;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#141b20;--ink:#e6ecef;--soft:#a2b0b8;--rule:#3a464e;--blue:#7fb0f5;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 20px 64px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:25px;line-height:1.25;margin:52px 0 12px}
+p,ol{margin:0 0 14px}
+ol{padding-left:24px} li{margin-bottom:14px} li::marker{color:var(--blue);font-weight:700}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:15px;color:var(--soft);font-weight:500}
+td+td,th+th{text-align:right;padding-left:16px}
+tfoot td{font-weight:700;border-bottom:0}
+.soft{color:var(--soft);font-size:16px}
+</style>
+</head>
+<body><main>
+<h1>I built a cost tool for AI scientists. Then I found out that my test of it was unfair.</h1>
+
+<h2>What I built</h2>
+<p>Some labs now use AI to design new metal alloys. I built a tool that the AI can call while it designs. It returns what the metals cost and which countries supply them. It is written in Python and runs as an MCP server or an HTTP API.</p>
+<p>For example, here is an alloy with equal parts of three metals, counted by atoms. Then the AI cuts the cobalt part in half:</p>
+<table>
+<thead><tr><th>Metal cost per kg of alloy</th><th>Equal parts</th><th>Half the cobalt</th></tr></thead>
+<tbody>
+<tr><td>Cobalt</td><td>$16.09</td><td>$9.73</td></tr>
+<tr><td>Nickel</td><td>$5.19</td><td>$6.28</td></tr>
+<tr><td>Chromium</td><td>$3.99</td><td>$4.83</td></tr>
+</tbody>
+<tfoot><tr><td>Total</td><td>$25.26</td><td>$20.84</td></tr></tfoot>
+</table>
+<p class="soft">US Geological Survey prices. Raw metal only. Parts may not add up exactly because of rounding. The tool does not predict if the cheaper alloy is as strong.</p>
+
+<h2>What I did</h2>
+<ol>
+<li><strong>I tested it, and it looked great.</strong> I asked an AI to design 60 alloys under a cost limit. With my tool, it met the limit 58 times. Without it, 3 times. With web search available instead, also 3 times.</li>
+<li><strong>I found that my test was unfair.</strong> I had set the limits and graded the answers with my tool’s own prices. The other groups could not see those prices.</li>
+<li><strong>I checked against outside prices.</strong> For the 19 alloys I could check, the AI’s memory was about as accurate as my tool. I had no outside price for iron, so I used my tool’s price. The AI also knew roughly where metals come from: its estimates of China’s share of imports were about 10 percentage points off on average, compared with my tool’s own data. That met the rule I had set for stopping that test.</li>
+<li><strong>I tested a new idea before I built it.</strong> Could the tool find a cheaper alloy with similar strength? Without my tool, the AI picked a right one from a short list for 7 of 10 alloys. Always picking the cheapest got 5. Seven was the limit I had set for stopping, so I stopped. Ten alloys is weak evidence, I graded the costs with my tool’s prices again, and published strengths for the same alloy often differ a lot.</li>
+</ol>
+
+<h2>What I learned</h2>
+<ol>
+<li><strong>First, test what the AI already knows.</strong> It is quick, and it can save you from building something that adds little.</li>
+<li><strong>Never grade a tool with its own data.</strong> My 58 of 60 looked like proof, but it was not.</li>
+<li><strong>Look for what the AI cannot know.</strong> I now think that private data, such as a lab’s own supplier quotes and stock, would help more than public prices. I have not tested that.</li>
+</ol>
+
+<p class="soft" style="margin-top:44px">These were small tests of one AI model, Claude Sonnet 5.5, on December 22 and 23, 2026. I directed the project and made the decisions. An AI coding assistant wrote the code and ran the tests.</p>
+</main></body></html>

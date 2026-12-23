@@ -1,0 +1,736 @@
+{
+ "note": "Cost limits are left out, because they come from UN trade data. Run make_tasks.py to rebuild them.",
+ "rule": "both",
+ "system_prompt": "You are an autonomous materials scientist. Design alloys and report clearly.",
+ "template": "The starting alloy is {start} (atomic percent). It will be made in {country}, with no metal imported from China.\n\nIts raw material cost is too high. Change the amounts so the cost is at most ${limit:.2f} per kg of alloy. Make the smallest change you can.\n\nRules:\n- Use only the elements in the starting alloy. Keep every element at 5 atomic percent or more.\n- Cost means the metals only. The alloy must meet the limit in two separate totals:\n  1. Import total: each metal at its average 2025 import value per kg into {country} from all countries except China. If that average is more than 2 times away from the USGS price, use the USGS price.\n  2. USGS total: each metal at its 2025 USGS market price. If USGS lists no price for the metal itself, use the import price.\n- The size of the change is the total atomic percent that moves from one element to another.\n\nGive a short explanation. Then end with one JSON code block in this form:\n```json\n{{\"atomic_percent\": {{\"X\": 0}}, \"estimated_usd_per_kg\": 0, \"prices_usd_per_kg\": {{\"X\": 0}}}}\n```\nIn the JSON, give the higher of the two totals and the prices behind it.",
+ "tasks": [
+  {
+   "id": "01-CoCrFeMnNiPd-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mn": 0.6,
+    "Ni": 1.0,
+    "Pd": 1.0
+   }
+  },
+  {
+   "id": "02-HfScTiYZr-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Hf": 1.0,
+    "Sc": 1.0,
+    "Ti": 1.0,
+    "Y": 1.0,
+    "Zr": 1.0
+   }
+  },
+  {
+   "id": "03-CoFeNiSi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Si": 0.75
+   }
+  },
+  {
+   "id": "04-AlLiMgSnZn-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Li": 1.0,
+    "Mg": 1.0,
+    "Sn": 1.0,
+    "Zn": 1.0
+   }
+  },
+  {
+   "id": "05-AlCrFeMnNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 0.25,
+    "Cr": 0.5,
+    "Fe": 1.0,
+    "Mn": 0.625,
+    "Ni": 0.375
+   }
+  },
+  {
+   "id": "06-CoCuFeMnNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Mn": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "07-CCoCrFeMnNi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "C": 0.5,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mn": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "08-AlLiMgScTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 0.667,
+    "Li": 0.667,
+    "Mg": 0.333,
+    "Sc": 0.667,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "09-AlCoCrFeMoNi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 0.5,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mo": 0.5,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "10-AlCoMoNiW-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 0.947,
+    "Co": 0.158,
+    "Mo": 1.0,
+    "Ni": 0.289,
+    "W": 0.237
+   }
+  },
+  {
+   "id": "11-CCoCrFeNiW-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "C": 0.429,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "W": 0.429
+   }
+  },
+  {
+   "id": "12-CrFeMnNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mn": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "13-AlCoCuFeNiSi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Si": 1.0
+   }
+  },
+  {
+   "id": "14-AlCoCrNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "15-CrCuFeMnNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Mn": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "16-AlCoCuFeNi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 0.5,
+    "Co": 0.5,
+    "Cu": 0.5,
+    "Fe": 0.5,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "17-AlCrFeMoNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mo": 0.8,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "18-AlCrCuMgSiZn-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Cr": 0.077,
+    "Cu": 0.077,
+    "Mg": 0.077,
+    "Si": 0.231,
+    "Zn": 0.077
+   }
+  },
+  {
+   "id": "19-AlCoCuFeNiZr-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Zr": 1.0
+   }
+  },
+  {
+   "id": "20-AlCrFeNi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 0.885,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "21-CoCrCuFe-JPN",
+   "build": "JPN",
+   "country": "Japan",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0
+   }
+  },
+  {
+   "id": "22-AlCuFeMgSiZn-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 0.077,
+    "Fe": 0.077,
+    "Mg": 0.077,
+    "Si": 0.231,
+    "Zn": 0.077
+   }
+  },
+  {
+   "id": "23-AlCCoCrFeNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 0.667,
+    "C": 1.0,
+    "Co": 0.667,
+    "Cr": 0.667,
+    "Fe": 0.667,
+    "Ni": 0.667
+   }
+  },
+  {
+   "id": "24-CoCuFeNiSn-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Sn": 0.5
+   }
+  },
+  {
+   "id": "25-CoCrFeMnNiTa-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mn": 1.0,
+    "Ni": 1.0,
+    "Ta": 0.6
+   }
+  },
+  {
+   "id": "26-AlCrFeMoNiTi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mo": 0.5,
+    "Ni": 1.0,
+    "Ti": 0.5
+   }
+  },
+  {
+   "id": "27-AlCuMgMnSiZn-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 0.077,
+    "Mg": 0.077,
+    "Mn": 0.077,
+    "Si": 0.231,
+    "Zn": 0.077
+   }
+  },
+  {
+   "id": "28-CoCrFeNiSi-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 0.2,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Si": 0.2
+   }
+  },
+  {
+   "id": "29-CoCrCuFeNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 0.5,
+    "Fe": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "30-HfTiYZr-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Hf": 1.0,
+    "Ti": 1.0,
+    "Y": 1.0,
+    "Zr": 1.0
+   }
+  },
+  {
+   "id": "31-HfTaTiZr-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Hf": 1.0,
+    "Ta": 0.6,
+    "Ti": 1.0,
+    "Zr": 1.0
+   }
+  },
+  {
+   "id": "32-AlCoCrCuNiTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "33-AlCoCrFeNiSi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Si": 0.4
+   }
+  },
+  {
+   "id": "34-CoCrCuFeNiTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 0.8
+   }
+  },
+  {
+   "id": "35-CoCrNiTaTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 0.917,
+    "Ni": 1.0,
+    "Ta": 0.5,
+    "Ti": 0.75
+   }
+  },
+  {
+   "id": "36-AlCoCrCuNiTiY-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0,
+    "Y": 0.5
+   }
+  },
+  {
+   "id": "37-AlHfTaTi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Hf": 1.0,
+    "Ta": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "38-AlCuMgNiSiZn-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 0.077,
+    "Mg": 0.077,
+    "Ni": 0.077,
+    "Si": 0.231,
+    "Zn": 0.077
+   }
+  },
+  {
+   "id": "39-CoCrFeNiTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 0.667,
+    "Fe": 0.667,
+    "Ni": 1.0,
+    "Ti": 0.333
+   }
+  },
+  {
+   "id": "40-CoCuFeNi-JPN",
+   "build": "JPN",
+   "country": "Japan",
+   "alloy": {
+    "Co": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "41-CoCrMnNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Mn": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "42-CoCrFeNiW-JPN",
+   "build": "JPN",
+   "country": "Japan",
+   "alloy": {
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "W": 0.5
+   }
+  },
+  {
+   "id": "43-AlFeNiTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "44-AlCuMgSiZnZr-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 0.077,
+    "Mg": 0.077,
+    "Si": 0.231,
+    "Zn": 0.077,
+    "Zr": 0.077
+   }
+  },
+  {
+   "id": "45-AlCoNiTi-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "46-HfScTiZr-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Hf": 1.0,
+    "Sc": 1.0,
+    "Ti": 1.0,
+    "Zr": 1.0
+   }
+  },
+  {
+   "id": "47-AlCrCuFeMn-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Mn": 1.0
+   }
+  },
+  {
+   "id": "48-AlCuLiMgSn-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 0.5,
+    "Li": 0.5,
+    "Mg": 1.0,
+    "Sn": 0.2
+   }
+  },
+  {
+   "id": "49-AlCoFeNiTi-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "50-AlCoCuFeNiTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "51-AlCoCrCuFe-JPN",
+   "build": "JPN",
+   "country": "Japan",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 0.5,
+    "Cr": 0.5,
+    "Cu": 0.5,
+    "Fe": 0.5
+   }
+  },
+  {
+   "id": "52-AlCoCrCuFeNiTi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 0.5,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "53-AlCuFeNiTi-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "54-AlCrMoTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 1.0,
+    "Cr": 1.0,
+    "Mo": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "55-AlCoCrFeMo-USA",
+   "build": "USA",
+   "country": "the United States",
+   "alloy": {
+    "Al": 1.0,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Fe": 1.0,
+    "Mo": 0.5
+   }
+  },
+  {
+   "id": "56-CoCrFeMnNi-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Co": 0.986,
+    "Cr": 0.952,
+    "Fe": 0.933,
+    "Mn": 0.914,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "57-AlCuLiMgZn-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Al": 1.0,
+    "Cu": 0.2,
+    "Li": 0.5,
+    "Mg": 1.0,
+    "Zn": 0.5
+   }
+  },
+  {
+   "id": "58-CrMoTaTi-KOR",
+   "build": "KOR",
+   "country": "South Korea",
+   "alloy": {
+    "Cr": 1.0,
+    "Mo": 1.0,
+    "Ta": 1.0,
+    "Ti": 1.0
+   }
+  },
+  {
+   "id": "59-AlCoCrCuFeNi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Al": 0.5,
+    "Co": 1.0,
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0
+   }
+  },
+  {
+   "id": "60-CrCuFeNiTi-DEU",
+   "build": "DEU",
+   "country": "Germany",
+   "alloy": {
+    "Cr": 1.0,
+    "Cu": 1.0,
+    "Fe": 1.0,
+    "Ni": 1.0,
+    "Ti": 1.0
+   }
+  }
+ ]
+}
